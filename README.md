@@ -75,13 +75,15 @@ sehingga ditulis sebagai "tidak sesuai ekspektasi umum e-commerce".
 
 ## Pembagian tugas
 
-| Anggota | Tugas |
-|---|---|
-| (nama 1) | (isi) |
-| (nama 2) | (isi) |
-| (nama 3) | (isi) |
-| (nama 4) | (isi) |
+| Anggota | NPM | Tugas |
+|---|---|---|
+| Agung Trylaksono | 23670107 | (isi tugas dan test case yang dikerjakan) |
+| Dhani Cahyo Kurnia Afanndy | 23670151 | (isi tugas dan test case yang dikerjakan) |
+| Rizki Haryditya Putra | 23670091 | (isi tugas dan test case yang dikerjakan) |
+| Taufuq Mansyur | 23670096 | (isi tugas dan test case yang dikerjakan) |
 
 ## Jira
 
-Tautan project: (isi tautan)
+Tautan project: https://agungtrylaksono17.atlassian.net/jira/software/projects/SDT/boards/4
+
+Tautan repository: https://github.com/agungtry17/suacedemo_automation_testing
